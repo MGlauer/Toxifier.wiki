@@ -15,3 +15,29 @@ Press the [-> Predict Toxicity] button to get toxicity predictions. Note that yo
 
 ![image](https://github.com/MGlauer/Toxifier/assets/7835111/2d4741ee-0be4-4b60-9104-571f1c8d491e)
 
+## **3. Download results**:
+
+You can download a machine-readable representation of the result by pressing the [Download JSON] button. The result for above predictions will be represented as follows:
+```
+[
+    {"smiles":"CCOc1ccc2nc(S(N)(=O)=O)sc2c1","direct_parents":[2,4,7,10],"predicted_parents":[2,4,7,10]},
+    {"smiles":"C(=O)(=O)","direct_parents":[12],"predicted_parents":[12]}
+]
+```
+Note that different kinds of toxicity are encoded using indices as follows:
+
+| Index | Toxicity Label | 
+-- | --
+0 | "NR-AR"
+1 | "NR-AR-LBD"
+2 | "NR-AhR"
+3 | "NR-Aromatase"
+4 | "NR-ER"
+5 | "NR-ER-LBD"
+6 | "NR-PPAR-gamma"
+7 | "SR-ARE"
+8 | "SR-ATAD5"
+9 | "SR-HSE"
+10 | "SR-MMP"
+11 | "SR-p53"
+12 | "No prediction"
